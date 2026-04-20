@@ -766,6 +766,34 @@
         display: none;
       }
     }
+    .nav-mobile-cta-item {
+  display: none;
+}
+
+.nav-mobile-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 46px;
+  padding: 0 18px;
+  border-radius: 12px;
+  background: var(--color-primary);
+  color: var(--color-white) !important;
+  font-weight: 700;
+  box-shadow: 0 8px 18px rgba(254, 65, 4, 0.20);
+}
+
+@media (max-width: 820px) {
+  .nav-mobile-cta-item {
+    display: block;
+    margin-top: 10px;
+  }
+
+  .nav-mobile-cta {
+    width: 100%;
+  }
+}
   </style>
 </head>
 
@@ -785,6 +813,9 @@
           <li><a href="cursos_tecnicos.html">Programas Técnicos</a></li>
           <li><a href="cursos_cortos.html" class="active">Cursos</a></li>
           <li><a href="blog.html">Blog</a></li>
+           <li class="nav-mobile-cta-item">
+    <a href="inscripcion.html" class="nav-mobile-cta">Inscríbete</a>
+  </li>
         </ul>
       </nav>
 
