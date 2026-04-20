@@ -7,7 +7,7 @@ const ofertaAcademica = {
     tipo: "tecnico",
     categoria: "Administración",
     nombre: "Auxiliar Administrativo",
-    imagen: "assets/images/programas/contabilidad.png",
+    imagen: "assets/images/programas/AuxAdmin.png",
     descripcion:
       "Nuestro programa de Técnico Laboral por Competencia en Auxiliar Administrativo está diseñado para formar técnicos con una base sólida en gestión empresarial, con habilidades y competencias administrativas y gerenciales prácticas. En INSTEUPAR, nos dedicamos a preparar a nuestros estudiantes para competir en el mercado laboral, brindando las herramientas necesarias para contribuir a las áreas productivas de las empresas o para iniciar y administrar su propio negocio.",
     resumenCard:
@@ -82,7 +82,7 @@ const ofertaAcademica = {
     tipo: "tecnico",
     categoria: "Educación",
     nombre: "Atención a la Primera Infancia",
-    imagen: "assets/images/programas/primera_infancia.png",
+    imagen: "assets/images/programas/AtenPrim.png",
     descripcion:
       "Nuestro programa de Técnico Laboral por competencia en Atención Integral a la Primera Infancia te prepara para desempeñar un papel crucial en el cuidado y la educación de los niños en sus diferentes etapas de desarrollo. Aprenderás habilidades esenciales para brindar una atención integral, incluyendo aspectos como protección, nutrición, salud y educación, siguiendo los lineamientos de la Política Educativa para la Primera Infancia.",
     resumenCard:
@@ -151,7 +151,7 @@ const ofertaAcademica = {
     tipo: "tecnico",
     categoria: "Seguridad",
     nombre: "Seguridad Ocupacional",
-    imagen: "assets/images/programas/seguridad_salud.png",
+    imagen: "assets/images/programas/Seguridad.png",
     descripcion:
       "Nuestro programa de Técnico Laboral por competencia en Seguridad Ocupacional te capacita para mantener un entorno laboral seguro y saludable de acuerdo con las normativas y reglamentaciones empresariales establecidas. Aprenderás a implementar prácticas de trabajo seguras y sanas, así como a gestionar riesgos ocupacionales en diferentes entornos laborales.",
     resumenCard:
@@ -222,7 +222,7 @@ const ofertaAcademica = {
     tipo: "tecnico",
     categoria: "Tecnología",
     nombre: "Sistemas",
-    imagen: "assets/images/programas/sistemas.png",
+    imagen: "assets/images/programas/TecnicoSistemas.png",
     descripcion:
       "Este programa te forma como técnico en sistemas con la capacidad de analizar, diseñar, desarrollar e implementar tecnologías de información y computación en el sector productivo. Aprenderás a planificar y ejecutar proyectos de manera objetiva, con un enfoque en la calidad y el mejoramiento continuo.",
     resumenCard:
@@ -281,7 +281,7 @@ const ofertaAcademica = {
     tipo: "tecnico",
     categoria: "Administración",
     nombre: "Asistente Administrativo y Gerencial",
-    imagen: "assets/images/programas/industrial.png",
+    imagen: "assets/images/programas/AsistenteAdmin.png",
     descripcion:
       "Este programa te forma como asistente administrativo y gerencial, dotándote de habilidades y competencias para la gestión empresarial. Aprenderás a competir en el mercado laboral, aportar a las áreas productivas de las empresas y emprender tu propio negocio.",
     resumenCard:
@@ -354,7 +354,7 @@ const ofertaAcademica = {
     tipo: "tecnico",
     categoria: "Investigación",
     nombre: "Investigación Judicial y Criminalística",
-    imagen: "assets/images/programas/marketing.png",
+    imagen: "assets/images/programas/Criminalistica.png",
     descripcion:
       "Este programa te forma como investigador judicial y criminalístico, dotándote de las habilidades y competencias necesarias para trabajar en la resolución de casos criminales. Aprenderás técnicas de investigación, análisis forense y trabajo de campo para desempeñarte de manera efectiva en el ámbito de la justicia.",
     resumenCard:
@@ -426,7 +426,7 @@ const ofertaAcademica = {
     tipo: "tecnico",
     categoria: "Audiovisual",
     nombre: "Auxiliar en Producción Audiovisual",
-    imagen: "assets/images/programas/marketing.png",
+    imagen: "assets/images/programas/Produccion.png",
     descripcion:
       "La carrera Técnico en Producción Audiovisual Estratégica forma profesionales capaces de conceptualizar, producir, postproducir y gestionar proyectos audiovisuales con una visión integral que combina técnica, narrativa, marca, estrategia digital y emprendimiento. El programa se desarrolla bajo un enfoque de producción audiovisual adaptable, utilizando dispositivos móviles y cámaras profesionales, priorizando el criterio audiovisual, la narrativa, la iluminación, el sonido y la estrategia por encima de la herramienta técnica. La formación se complementa con master class impartidas por especialistas de la industria, que permiten conocer flujos de trabajo reales, tendencias actuales y experiencias profesionales del sector audiovisual.",
     resumenCard:
@@ -492,7 +492,7 @@ const ofertaAcademica = {
     tipo: "curso",
     categoria: "Marketing",
     nombre: "Mercadeo y Ventas",
-    imagen: "assets/images/programas/marketing.png",
+    imagen: "assets/images/cursos/Mercadeo.png",
     descripcion:
       "En el curso de Mercadeo y Ventas de INSTEUPAR, los estudiantes adquirirán habilidades fundamentales para implementar procesos que respalden todas las etapas del ciclo comercial, desde la investigación de mercado hasta el servicio postventa. Con un enfoque integral en el estudio del mercado, los participantes aprenderán estrategias efectivas de lanzamiento, promoción y ventas para productos y servicios, con el objetivo de alcanzar la satisfacción del cliente y el éxito empresarial.",
     resumenCard:
@@ -522,7 +522,7 @@ const ofertaAcademica = {
     tipo: "curso",
     categoria: "Tecnología",
     nombre: "Auxiliar en Sistemas Nivel 1",
-    imagen: "assets/images/programas/sistemas.png",
+    imagen: "assets/images/cursos/Sistemas1.png",
     descripcion:
       "En el curso de Auxiliar en Sistemas Nivel 1 de INSTEUPAR, preparamos a individuos con sólidas competencias para analizar, diseñar, desarrollar e implementar tecnologías de información y computación en entornos empresariales, garantizando una ejecución objetiva y de alta calidad que permita un continuo mejoramiento.",
     resumenCard:
@@ -553,7 +553,7 @@ const ofertaAcademica = {
     tipo: "curso",
     categoria: "Tecnología",
     nombre: "Auxiliar en Sistemas Nivel 2",
-    imagen: "assets/images/programas/sistemas.png",
+    imagen: "assets/images/cursos/Sistemas2.png",
     descripcion:
       "En el curso rápido de Auxiliar en Sistemas Nivel 2 de INSTEUPAR, nivel avanzado, capacitamos a individuos con sólidas competencias para analizar, diseñar, desarrollar e implementar tecnologías de información y computación en entornos empresariales, garantizando una ejecución objetiva y de alta calidad que permita un mejoramiento continuo. Aprenderás Word, Excel y PowerPoint avanzados, mantenimiento y programas de edición de imágenes y videos.",
     resumenCard:
@@ -589,7 +589,7 @@ const ofertaAcademica = {
     tipo: "curso",
     categoria: "Tecnología",
     nombre: "Mantenimiento y Reparación de Computadores",
-    imagen: "assets/images/programas/industrial.png",
+    imagen: "assets/images/cursos/Mantenimiento.png",
     descripcion:
       "En este curso de Mantenimiento y Reparación de Computadores de INSTEUPAR, los estudiantes aprenderán las habilidades fundamentales para realizar tareas de mantenimiento preventivo y correctivo en equipos de cómputo, así como para solucionar problemas comunes de hardware y software en sistemas informáticos personales.",
     resumenCard:
@@ -620,7 +620,7 @@ const ofertaAcademica = {
     tipo: "curso",
     categoria: "Diseño",
     nombre: "Diseño Gráfico",
-    imagen: "assets/images/programas/contabilidad.png",
+    imagen: "assets/images/cursos/Diseno.png",
     descripcion:
       "El Curso de Diseño Gráfico ofrecido por el Instituto INSTEUPAR capacita a los estudiantes en el manejo de herramientas de diseño gráfico, permitiéndoles crear una amplia gama de materiales visuales. Desde el diseño de páginas web hasta la creación de tarjetas de invitación, marcos de fotos, vallas publicitarias y diversos documentos, así como presentaciones animadas, diplomas y mucho más.",
     resumenCard:
@@ -650,7 +650,7 @@ const ofertaAcademica = {
     tipo: "curso",
     categoria: "Gestión",
     nombre: "Caja Registradora",
-    imagen: "assets/images/programas/seguridad_salud.png",
+    imagen: "assets/images/cursos/Caja.png",
     descripcion:
       "El curso de Caja Registradora de INSTEUPAR ofrece a los estudiantes los conocimientos y habilidades necesarios para operar y administrar eficientemente sistemas de punto de venta. A través de este curso, los participantes aprenderán a manejar transacciones financieras, realizar cálculos de ventas, gestionar inventarios y proporcionar un servicio al cliente de calidad.",
     resumenCard:
@@ -680,7 +680,7 @@ const ofertaAcademica = {
     tipo: "curso",
     categoria: "Audiovisual",
     nombre: "Producción Audiovisual",
-    imagen: "assets/images/programas/marketing.png",
+    imagen: "assets/images/cursos/Produccion.png",
     descripcion:
       "El curso de Producción Audiovisual brinda los conocimientos básicos para crear contenidos audiovisuales de forma práctica, utilizando celular o cámara. Los estudiantes aprenden grabación, iluminación, sonido y edición, aplicados a proyectos personales, educativos o comerciales.",
     resumenCard:
