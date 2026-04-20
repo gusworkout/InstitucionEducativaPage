@@ -1,0 +1,57 @@
+:root {
+  --primary: #FE4104;
+  --dark: #333333;
+  --blue: #234068;
+  --cyan: #00C8DF;
+  --pink: #D0799A;
+  --white: #FFFFFF;
+
+  --font-title: 'Arsenica', serif;
+  --font-text: 'Poppins', sans-serif;
+}
+
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-text);
+}
+
+.navbar {
+  background: var(--white);
+  border-bottom: 1px solid #eee;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  height: 50px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 500;
+}
+
+.menu a:hover {
+  color: var(--primary);
+}
+
