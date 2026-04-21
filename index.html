@@ -5,6 +5,26 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>INSTEUPAR | Inicio</title>
+  <meta name="description"
+    content="Estudia en INSTEUPAR Valledupar. Ofrecemos cursos técnicos y formación laboral accesible desde $12.000 semanales. Inscríbete y transforma tu futuro.">
+  <meta name="keywords"
+    content="cursos técnicos Valledupar, estudiar en Valledupar, cursos cortos, INSTEUPAR, formación laboral, educación técnica Colombia">
+  <meta name="author" content="INSTEUPAR">
+  <meta name="robots" content="index, follow">
+  <meta name="geo.region" content="CO-CES">
+  <meta name="geo.placename" content="Valledupar">
+  <meta name="geo.position" content="10.4631;-73.2532">
+  <meta name="ICBM" content="10.4631, -73.2532">
+  <meta property="og:title" content="INSTEUPAR Valledupar | Cursos Técnicos">
+  <meta property="og:description"
+    content="Estudia carreras técnicas y cursos cortos desde $12.000 semanales. Formación accesible en Valledupar.">
+  <meta property="og:image" content="https://tudominio.com/assets/images/Inscribete.jpg">
+  <meta property="og:url" content="https://tudominio.com">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="INSTEUPAR Valledupar">
+  <meta name="twitter:description" content="Cursos técnicos y formación laboral en Valledupar.">
+  <meta name="twitter:image" content="https://tudominio.com/assets/images/preview.jpg">
   <link rel="icon" type="image/svg+xml" href="assets/icons/ico.svg">
   <link rel="shortcut icon" href="assets/icons/ico.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -839,6 +859,56 @@
         width: 100%;
       }
     }
+    .whatsapp-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1200;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: #25D366;
+  color: #ffffff;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.whatsapp-float i {
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 34px rgba(0, 0, 0, 0.22);
+  color: #ffffff;
+}
+
+@media (max-width: 640px) {
+  .whatsapp-float {
+    right: 16px;
+    bottom: 16px;
+    width: 56px;
+    height: 56px;
+    min-height: 56px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 50%;
+  }
+
+  .whatsapp-float span {
+    display: none;
+  }
+
+  .whatsapp-float i {
+    font-size: 1.45rem;
+  }
+}
   </style>
 </head>
 
@@ -1087,7 +1157,16 @@
       <div class="footer-bottom">© 2026 INSTEUPAR. Formación para la excelencia profesional.</div>
     </div>
   </footer>
-
+<a
+  href="https://wa.me/573001234567?text=Hola,%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20INSTEUPAR"
+  class="whatsapp-float"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Hablar por WhatsApp"
+>
+  <i class="bi bi-whatsapp"></i>
+  <span>Escríbenos</span>
+</a>
   <script>
     const navToggle = document.getElementById('navToggle');
     const navMenu = document.getElementById('navMenu');
